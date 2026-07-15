@@ -1,0 +1,14 @@
+//
+// Created by hygge on 7/10/26.
+//
+
+#ifndef CHAINOFRESPONSIBILITY_REQUESTTYPE_H
+#define CHAINOFRESPONSIBILITY_REQUESTTYPE_H
+
+enum class RequestType {
+    HANDLE1,
+    HANDLE2,
+    HANDLE3,
+};
+
+#endif //CHAINOFRESPONSIBILITY_REQUESTTYPE_H

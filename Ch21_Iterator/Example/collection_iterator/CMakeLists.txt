@@ -1,0 +1,4 @@
+add_library(collection_iterator INTERFACE)
+target_include_directories(collection_iterator INTERFACE ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(collection_iterator INTERFACE iterator collection)
+target_compile_features(collection_iterator INTERFACE cxx_std_17)

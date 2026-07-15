@@ -1,0 +1,4 @@
+add_library(collection INTERFACE)
+target_include_directories(collection INTERFACE ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(collection INTERFACE iterator)
+target_compile_features(collection INTERFACE cxx_std_17)
